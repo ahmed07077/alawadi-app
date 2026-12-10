@@ -1,27 +1,29 @@
 {
   "latest": {
-    "version": "5.51.7",
-    "url": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.7/alawadi-5.51.7.apk",
+    "version": "5.51.8",
+    "url": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.8/alawadi-5.51.8.apk",
     "notes": [
-      "مشاركة كشف الحساب رجعت تشتغل: «مشاركة الكشف» و«حفظ الكشف كصورة» و«كشف حساب PDF» — من شاشة العميل ومن التقارير.",
-      "مشاركة فواتير العميل مجمعة رجعت تشتغل كمان، وكشف حساب المورد كذلك — كانوا واقفين بنفس العطل.",
-      "مشاركة الفاتورة على واتساب مبقتش تقول «مشكلة في حفظ الصورة» بعد ما تنجح."
+      "كشف الحساب الطويل بقى بينزل على أكتر من صورة (سقف 12,000 بكسل للصورة) وبيتبعتوا كلهم مرة واحدة، فالكشوف الكبيرة مبقتش تفشل على الموبايل.",
+      "مشاركة الصور بقت تبلّغ لو الإنشاء فشل بدل ما تفضل ساكتة.",
+      "صندوق الإجماليات في الكشف اتظبط ارتفاعه.",
+      "رسالة الخطأ الكدابة بعد مشاركة واتساب اتشالت.",
+      "مفتاح ترجمة ناقص (deletedK) اتضاف، وعنوان صفحة التكملة اتصلح."
     ],
-    "size": 1363654,
-    "sha256": "20fa0080026ddabea9c374b2453c6587a037f58bf4e0f61f4ee64ff505656e2a",
+    "size": 1358607,
+    "sha256": "e1539f4ac6b065d87d0d3eb2e4177fc11d119d6b446cb3aba0815d6239149abf",
     "patch": {
       "method": "instinct-patch-1",
       "from": {
-        "sha256": "5a676d5d48bc92965e5f79186bb45dd93626dfe0b4324fe80e3b655861745b4a",
-        "size": 1363654
-      },
-      "to": {
         "sha256": "20fa0080026ddabea9c374b2453c6587a037f58bf4e0f61f4ee64ff505656e2a",
         "size": 1363654
       },
-      "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.7/alawadi-5.51.6-to-5.51.7.patch",
-      "sha256": "06b098be0ec467d5af40cfa97c463c0bd3eace972ba3989208769de5e10aaaa5",
-      "size": 60581
+      "to": {
+        "sha256": "e1539f4ac6b065d87d0d3eb2e4177fc11d119d6b446cb3aba0815d6239149abf",
+        "size": 1358607
+      },
+      "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.8/alawadi-5.51.7-to-5.51.8.patch",
+      "sha256": "2f66e57cb5ac2e18033af290780ef2189666c9c655acd6507ca7d7892d2193c6",
+      "size": 283865
     }
   },
   "vat": {
