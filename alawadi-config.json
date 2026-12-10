@@ -1,30 +1,98 @@
 {
   "latest": {
-    "version": "5.51.8",
-    "url": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.8/alawadi-5.51.8.apk",
+    "version": "5.51.9",
+    "url": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.9/alawadi-5.51.9.apk",
     "notes": [
-      "كشف الحساب الطويل بقى بينزل على أكتر من صورة (سقف 12,000 بكسل للصورة) وبيتبعتوا كلهم مرة واحدة، فالكشوف الكبيرة مبقتش تفشل على الموبايل.",
-      "مشاركة الصور بقت تبلّغ لو الإنشاء فشل بدل ما تفضل ساكتة.",
-      "صندوق الإجماليات في الكشف اتظبط ارتفاعه.",
-      "رسالة الخطأ الكدابة بعد مشاركة واتساب اتشالت.",
-      "مفتاح ترجمة ناقص (deletedK) اتضاف، وعنوان صفحة التكملة اتصلح."
+      "التحديث بقى يكمّل من آخر بايت نزّله بدل ما يبدأ من الأول: لو النت قطع أو التطبيق اتقفل، التنزيل بيكمل من مكانه.",
+      "ملف التنزيل الجزئي بقى محفوظ في مكان التطبيق الخاص، فمش بيتمسح لما الموبايل يفضّي الكاش.",
+      "التطبيق بقى يستخدم الملف اللي نزّله لو السيرفر رد إن الملف عنده كامل، بدل ما ينزّله تاني.",
+      "وبقى في باتش لكل نسخة من آخر أربع نسخ، فالتحديث بينزّل اللي يطابق النسخة المثبتة بس.",
+      "ولو ملف جزئي اتنزّل من عنوان تاني، التطبيق بيمسحه قبل ما يكمل — عشان مايتكوّنش ملف مخلوط."
     ],
-    "size": 1358607,
-    "sha256": "e1539f4ac6b065d87d0d3eb2e4177fc11d119d6b446cb3aba0815d6239149abf",
+    "size": 1362703,
+    "sha256": "39a0d231b61deaa6dc778cb8cffcfeeebbf54d8f2295fbd80699f232d4659b7f",
     "patch": {
       "method": "instinct-patch-1",
       "from": {
-        "sha256": "20fa0080026ddabea9c374b2453c6587a037f58bf4e0f61f4ee64ff505656e2a",
-        "size": 1363654
-      },
-      "to": {
+        "version": "5.51.8",
         "sha256": "e1539f4ac6b065d87d0d3eb2e4177fc11d119d6b446cb3aba0815d6239149abf",
         "size": 1358607
       },
-      "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.8/alawadi-5.51.7-to-5.51.8.patch",
-      "sha256": "2f66e57cb5ac2e18033af290780ef2189666c9c655acd6507ca7d7892d2193c6",
-      "size": 283865
-    }
+      "to": {
+        "version": "5.51.9",
+        "sha256": "39a0d231b61deaa6dc778cb8cffcfeeebbf54d8f2295fbd80699f232d4659b7f",
+        "size": 1362703
+      },
+      "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.9/alawadi-5.51.8-to-5.51.9.patch",
+      "sha256": "6ef7b752a3a04d627156689c7009d5eba359517ed7d875d1e43ea75edfd658d8",
+      "size": 68911
+    },
+    "patches": [
+      {
+        "method": "instinct-patch-1",
+        "from": {
+          "version": "5.51.5",
+          "sha256": "a333b8881d165ec2052f88613399fd9410115feb0e9b0fd26555c85567f9b89f",
+          "size": 1359558
+        },
+        "to": {
+          "version": "5.51.9",
+          "sha256": "39a0d231b61deaa6dc778cb8cffcfeeebbf54d8f2295fbd80699f232d4659b7f",
+          "size": 1362703
+        },
+        "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.9/alawadi-5.51.5-to-5.51.9.patch",
+        "sha256": "991955589d3171fe704163b16dab4515cbc18e0a87e884f730e18196a359845e",
+        "size": 526548
+      },
+      {
+        "method": "instinct-patch-1",
+        "from": {
+          "version": "5.51.6",
+          "sha256": "5a676d5d48bc92965e5f79186bb45dd93626dfe0b4324fe80e3b655861745b4a",
+          "size": 1363654
+        },
+        "to": {
+          "version": "5.51.9",
+          "sha256": "39a0d231b61deaa6dc778cb8cffcfeeebbf54d8f2295fbd80699f232d4659b7f",
+          "size": 1362703
+        },
+        "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.9/alawadi-5.51.6-to-5.51.9.patch",
+        "sha256": "72c0afcf8d2430662df41dcef8b0d24ff1c976e4b4367effe018e8cfd12138ba",
+        "size": 525309
+      },
+      {
+        "method": "instinct-patch-1",
+        "from": {
+          "version": "5.51.7",
+          "sha256": "20fa0080026ddabea9c374b2453c6587a037f58bf4e0f61f4ee64ff505656e2a",
+          "size": 1363654
+        },
+        "to": {
+          "version": "5.51.9",
+          "sha256": "39a0d231b61deaa6dc778cb8cffcfeeebbf54d8f2295fbd80699f232d4659b7f",
+          "size": 1362703
+        },
+        "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.9/alawadi-5.51.7-to-5.51.9.patch",
+        "sha256": "3bdc9c3aa0353887a328ee91a36be6ce96f41f2a0aecc9b7ae9de939f11014e3",
+        "size": 525023
+      },
+      {
+        "method": "instinct-patch-1",
+        "from": {
+          "version": "5.51.8",
+          "sha256": "e1539f4ac6b065d87d0d3eb2e4177fc11d119d6b446cb3aba0815d6239149abf",
+          "size": 1358607
+        },
+        "to": {
+          "version": "5.51.9",
+          "sha256": "39a0d231b61deaa6dc778cb8cffcfeeebbf54d8f2295fbd80699f232d4659b7f",
+          "size": 1362703
+        },
+        "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.9/alawadi-5.51.8-to-5.51.9.patch",
+        "sha256": "6ef7b752a3a04d627156689c7009d5eba359517ed7d875d1e43ea75edfd658d8",
+        "size": 68911
+      }
+    ]
   },
   "vat": {
     "default": 14
