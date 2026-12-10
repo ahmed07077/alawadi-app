@@ -1,27 +1,26 @@
 {
   "latest": {
-    "version": "5.51.3",
-    "url": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.3/alawadi-5.51.3.apk",
+    "version": "5.51.4",
+    "url": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.4/alawadi-5.51.4.apk",
     "notes": [
-      "كل ما تفتح البرنامج بيفحص التحديث لوحده — أول ما تبقى فيه نسخة أحدث بتجيلك رسالة فيها رقم النسخة وحجم التنزيل، ولو انت على آخر نسخة مفيش أي إزعاج.",
-      "لو التنزيل ما بدأش (مفيش نت أو الإذن مقفول) الرسالة بترجع تاني المرة الجاية بدل ما تختفي نهائيًا.",
-      "لو الفحص فشل البرنامج بيقول «مش قادر أتحقق دلوقتي» بدل ما يدّعي إن نسختك هي الأحدث."
+      "أي تنزيل للملف الكامل بقى بياخد موافقتك الأول ويوريك الحجم — حتى لو انت على الواي فاي. مفيش ملف كامل بينزل من غير ما توافق.",
+      "التحديث المختصر بيفضل ينزل لوحده من غير سؤال، ولو نسختك مش أساس التحديث المختصر بيجيلك سؤال بالحجم الكامل الأول."
     ],
     "size": 1359558,
-    "sha256": "3e9961f1d1e203cc04c147217b5ee30c9ce75c779bb94d6cda375fa2aae7f3c1",
+    "sha256": "1f35455654423145a8a69e139cc1c8d9a86508cda9054d7cecc2674116377730",
     "patch": {
       "method": "instinct-patch-1",
       "from": {
-        "sha256": "1b9e00a972e1ce13be1982849f35b7dad20d504df399aa203b60c07868399afe",
-        "size": 1359558
-      },
-      "to": {
         "sha256": "3e9961f1d1e203cc04c147217b5ee30c9ce75c779bb94d6cda375fa2aae7f3c1",
         "size": 1359558
       },
-      "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.3/alawadi-5.51.2-to-5.51.3.patch",
-      "sha256": "d81c267fef7753e6fbd46801737d0d6c65fd8782b7a31ac6e7c5aba2317efd1e",
-      "size": 64241
+      "to": {
+        "sha256": "1f35455654423145a8a69e139cc1c8d9a86508cda9054d7cecc2674116377730",
+        "size": 1359558
+      },
+      "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.4/alawadi-5.51.3-to-5.51.4.patch",
+      "sha256": "cf70d4344e9d25365f986c86f761b0b888777505bd0fc7a7a25c6a53ba942269",
+      "size": 62929
     }
   },
   "vat": {
