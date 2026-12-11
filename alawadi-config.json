@@ -1,30 +1,14 @@
 {
   "latest": {
-    "version": "5.51.23",
-    "versionName": "5.51.23",
-    "url": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.23/alawadi-5.51.23.apk",
+    "version": "5.51.24",
+    "versionName": "5.51.24",
+    "url": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.24/alawadi-5.51.24.apk",
     "notes": [
-      "شريط تصنيفات المخزون بقى بيتزحلق أفقيًا، فآخر شريحة («بدون») بقت تبان كاملة بدل ما كانت بتتقص عند حافة الشاشة."
+      "إيموجي ⬇️ الخام في شاشة سؤال التحديث على بيانات الموبايل بقى أيقونة زي باقي أيقونات التطبيق."
     ],
     "size": 1334231,
-    "sha256": "45766e860e7e8e6dfd86ff40e6f00d8f197c4122ec29328ef62bb6ef4b8b6af5",
-    "versionCode": 165,
-    "patch": {
-      "method": "instinct-patch-1",
-      "from": {
-        "version": "5.51.20",
-        "sha256": "b5a6f8fc89b03a3a041b30b207cf0ede5379f535827a06664a7e9b2507641977",
-        "size": 1334231
-      },
-      "to": {
-        "version": "5.51.23",
-        "sha256": "45766e860e7e8e6dfd86ff40e6f00d8f197c4122ec29328ef62bb6ef4b8b6af5",
-        "size": 1334231
-      },
-      "file": "https://github.com/ahmed07077/alawadi-app/releases/download/v5.51.23/alawadi-5.51.20-to-5.51.23.patch",
-      "sha256": "17d1b073bdb47d34493653694bed724436fd6215c2135fb69a1cd3334c96e2fc",
-      "size": 69771
-    },
+    "sha256": "b4432c588e485c8fb082111feea088614f47ae2441a2827d2e8b4e02a661ff19",
+    "versionCode": 166,
     "patches": [
       {
         "method": "instinct-patch-1",
